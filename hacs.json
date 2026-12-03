@@ -1,5 +1,5 @@
 {
   "name": "WeatherSense Card",
   "render_readme": true,
-  "filename": "dist/weathersense-card.js"
+  "filename": "weathersense-card.js"
 }
